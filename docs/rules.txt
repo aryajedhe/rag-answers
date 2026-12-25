@@ -1,0 +1,4 @@
+Sample rules for testing this project. These are made up and do not belong to any real college.
+Library: Students can borrow two books at a time for 14 days. A late book is fined 5 rupees per day.
+Attendance: Students need at least 75 percent attendance to sit for the semester exam.
+Labs: Students must carry their identity card to every practical session.
